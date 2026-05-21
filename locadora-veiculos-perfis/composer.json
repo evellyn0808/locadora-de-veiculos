@@ -1,0 +1,15 @@
+{
+    "name": "locadora/jogos",
+    "description": "Sistema de Locadora de Jogos",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Interfaces\\": "interfaces/",
+            "Models\\": "models/",
+            "Services\\": "services/"
+        }
+    },
+    "require": {
+        "php": ">=7.4"
+    }
+}

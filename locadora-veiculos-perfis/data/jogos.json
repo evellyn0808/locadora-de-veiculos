@@ -1,0 +1,38 @@
+[
+    {
+        "tipo": "Console",
+        "modelo": "The Last of Us Part II",
+        "codigo": "TLOU-PS5-01",
+        "disponivel": false
+    },
+    {
+        "tipo": "PC",
+        "modelo": "Cyberpunk 2077",
+        "codigo": "CP77-PC-02",
+        "disponivel": true
+    },
+    {
+        "tipo": "Console",
+        "modelo": "Elden Ring",
+        "codigo": "ER-XBOX-03",
+        "disponivel": true
+    },
+    {
+        "tipo": "PC",
+        "modelo": "The Witcher 3",
+        "codigo": "TW3-PC-01",
+        "disponivel": false
+    },
+    {
+        "tipo": "Console",
+        "modelo": "Zelda: Tears of the Kingdom",
+        "codigo": "ZELDA-NS-01",
+        "disponivel": true
+    },
+    {
+        "tipo": "Console",
+        "modelo": "Elden Ring",
+        "codigo": "ER-XBOX-03",
+        "disponivel": true
+    }
+]
